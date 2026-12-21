@@ -243,6 +243,8 @@ Credit-Rank/
 ### Datasets Excluded via `.gitignore`
 Raw competition CSVs are excluded from version control and must be provided separately to re-run training:
 
+https://drive.google.com/drive/folders/1LS1SBkvuo-AQsUxzaIldz5U-5ltCh9lm
+
 | File | Shape | Approx. Size | Role |
 | :--- | :--- | ---: | :--- |
 | `train.csv` | `171,202 × 34` | `44.3 MB` | Training features and `TARGET` labels |
@@ -261,7 +263,7 @@ pip install numpy pandas matplotlib seaborn scikit-learn scipy lightgbm xgboost 
 ```
 
 ### Option 1: Run on Google Colab (Original Environment)
-1. Upload `train.csv`, `test.csv`, and `sample_submission.csv` into a Google Drive folder named **`Competition`** directly inside **My Drive** (`MyDrive/Competition/`).
+1. Download `train.csv`, `test.csv`, and `sample_submission.csv` from the **[shared Google Drive folder](https://drive.google.com/drive/folders/1LS1SBkvuo-AQsUxzaIldz5U-5ltCh9lm)** and upload them into a folder named **`Competition`** directly inside your **My Drive** (`MyDrive/Competition/`). *(Or use **Add shortcut to Drive** inside Google Drive and place the shortcut at `MyDrive/Competition`.)*
 2. Open `Credit Rank.ipynb` in Google Colab.
 3. Run the cells sequentially from top to bottom. The first cell mounts Google Drive automatically.
 
@@ -272,7 +274,6 @@ pip install numpy pandas matplotlib seaborn scikit-learn scipy lightgbm xgboost 
    ```bash
    git clone [https://github.com/70miwa/Credit-Rank.git](https://github.com/70miwa/Credit-Rank.git)
    cd Credit-Rank
-   ```
 2. Place `train.csv`, `test.csv`, and `sample_submission.csv` inside a local folder (e.g., `./data/`).
 3. Install dependencies from the command above and launch `Credit Rank.ipynb` in JupyterLab or VS Code.
 4. Skip the Google Drive mount cell (`drive.mount(...)`) and point `%cd`, `folder_path`, and `base_dir` to your local data directory.
